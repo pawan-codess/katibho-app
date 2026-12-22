@@ -1,0 +1,29 @@
+# live database backups: hold real trips, never commit
+backups/
+*.sql
+!worker/schema.sql
+
+# secrets and keys
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+*.p12
+
+# packages and tool output
+node_modules/
+build/
+.wrangler/
+test-results/
+playwright-report/
+__pycache__/
+*.log
+
+# local editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.local
+*.swp

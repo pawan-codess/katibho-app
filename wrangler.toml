@@ -1,0 +1,19 @@
+name = "katibho"
+main = "worker/src/index.js"
+compatibility_date = "2025-06-01"
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "katibho"
+database_id = "your-d1-database-id"
+
+# Cloudflare builds branches other than main with `wrangler preview`, which needs
+# its own database setting. Previews use the same database as the live app.
+[[previews.d1_databases]]
+binding = "DB"
+database_name = "katibho"
+database_id = "your-d1-database-id"

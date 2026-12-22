@@ -1,0 +1,9 @@
+{
+  "name": "katibho",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node source/build.mjs",
+    "test": "node source/build.mjs && node --no-warnings source/test/server.test.mjs && node --no-warnings source/test/sync.test.mjs && node --no-warnings source/test/e2e.mjs"
+  }
+}
